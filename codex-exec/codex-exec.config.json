@@ -1,0 +1,18 @@
+{
+  "askPerSession": true,
+  "roles": {
+    "impl": {
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "ultra",
+      "fast": true,
+      "sandbox": "workspace-write"
+    },
+    "review": {
+      "model": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "fast": true,
+      "sandbox": "read-only",
+      "ephemeral": true
+    }
+  }
+}
