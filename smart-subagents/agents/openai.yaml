@@ -1,0 +1,4 @@
+interface:
+  display_name: "智能体调度"
+  short_description: "按任务依赖和并行收益分配子智能体，由主智能体核验并汇总结果"
+  default_prompt: "请用 $smart-subagents 判断这项任务是否值得并行，按需分工，核验后统一交付。"
