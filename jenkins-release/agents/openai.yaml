@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jenkins 项目发布"
+  short_description: "根据当前项目的流水线构建、验收并生成可直接复制的运维更新邮件"
+  default_prompt: "使用 $jenkins-release 按当前项目的实际发布流程发镜像服，允许提交本次变更并推送相关测试和镜像服分支，验证通过后给我可直接复制的运维邮件。"
